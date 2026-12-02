@@ -45,6 +45,8 @@ const projects = [
   { t: 'Hangman', c: 'games', u: 'https://tommfr38.github.io/hangman/', d: 'Hangman in your browser.' },
   { t: 'Text Analyzer', c: 'tools', u: 'https://tommfr38.github.io/textanalyzer/', d: 'Paste text to see word counts, character counts and more.' },
   { t: 'Simple Calculator', c: 'tools', u: 'https://tommfr38.github.io/CalculatorSimple/', d: 'Basic web calculator.' },
+  { t: 'CustomBadges', c: 'discord', u: 'https://github.com/tommfr38/CustomBadges-Vencord', d: 'Vencord plugin: show any Discord badge or your own image badges, client-side.' },
+  { t: 'LarpUsername', c: 'discord', u: 'https://github.com/tommfr38/larpusername-vencord', d: 'Vencord plugin: change your Discord username to anything, client-side.' },
   { t: 'Status Switcher', c: 'discord', u: 'https://tommfr38.github.io/statusswitcher/', d: 'Automate your Discord status without hassle.' },
   { t: 'Click Me', c: 'fun', u: 'https://tommfr38.github.io/clickme/', d: "A dumb little button that reacts when you won't stop clicking it." },
   { t: 'Text Planner', c: 'tools', u: 'https://tommfr38.github.io/textplanner/', d: "Plan text here to make sure you don't make a mistake." },

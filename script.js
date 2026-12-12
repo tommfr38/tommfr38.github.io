@@ -3,6 +3,7 @@
 const projects = [
   { t: 'NeverFap', c: 'tools', u: 'https://tommfr38.github.io/neverfap/', d: 'Stop gooning. Live healthier.' },
   { t: 'TEdit-linux', c: 'tools', u: 'https://github.com/tommfr38/TEdit-linux', d: 'Native Rust rewrite of the TEdit Terraria world editor for Linux.' },
+  { t: 'tokalabs', c: 'tokalabs', u: 'https://tokalabs.dev', d: 'Greatness, Together' },
   { t: 'Relocate', c: 'tools', u: 'https://tommfr38.github.io/relocate/', d: "Change your phone's GPS location with ease." },
   {t: 'toexe', c: 'tools', slot: 6, u: 'https://tommfr38.com/toexe/', d: 'Turn a Mac .app into a Windows .exe (Electron and Java apps), from the terminal.' },
   {
@@ -83,7 +84,7 @@ for (const p of projects.filter((p) => p.slot !== undefined)) {
   projects.splice(Math.min(p.slot, projects.length), 0, p);
 }
 
-const CATEGORIES = ['tools', 'games', 'discord', 'fun', 'info', 'mods'];
+const CATEGORIES = ['tools', 'games', 'discord', 'fun', 'info', 'mods', 'tokalabs'];
 
 const list = document.getElementById('list');
 const filter = document.getElementById('filter');

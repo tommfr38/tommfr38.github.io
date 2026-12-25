@@ -2,6 +2,15 @@
 // slot = pinned 0-based position in the list; enforced below, so adding or reordering entries never moves it.
 const projects = [
   { t: 'NeverFap', c: 'tools', u: 'https://tommfr38.github.io/neverfap/', d: 'Stop gooning. Live healthier.' },
+  {
+    t: 'Claude Viewer',
+    c: 'tools',
+    d: 'Your Claude plan limits on a Flipper Zero, with a countdown to every reset.',
+    links: [
+      { t: 'install', u: 'https://tommfr38.com/claude-viewer/' },
+      { t: 'source', u: 'https://github.com/tommfr38/claude-viewer' },
+    ],
+  },
   { t: 'TEdit-linux', c: 'tools', u: 'https://github.com/tommfr38/TEdit-linux', d: 'Native Rust rewrite of the TEdit Terraria world editor for Linux.' },
   { t: 'tokalabs', c: 'tokalabs', u: 'https://tokalabs.dev', d: 'Greatness, Together' },
   { t: 'Relocate', c: 'tools', u: 'https://tommfr38.github.io/relocate/', d: "Change your phone's GPS location with ease." },

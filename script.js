@@ -13,15 +13,6 @@ const projects = [
   },
   { t: 'TEdit-linux', c: 'tools', u: 'https://github.com/tommfr38/TEdit-linux', d: 'Native Rust rewrite of the TEdit Terraria world editor for Linux.' },
   { t: 'Vinny', c: 'tools', u: 'https://github.com/tommfr38/vinny', d: 'The coolest mod for Discord Phoenix!'},
-    {
-    t: 'ezc',
-    c: 'tools',
-    d: 'Compile any folder of code into a Mac .app. Python, C, C++, Swift, Rust, C#, Go, Java and more.',
-    links: [
-      { t: 'install', u: 'https://tommfr38.com/ezcompiler/' },
-      { t: 'source', u: 'https://github.com/tommfr38/ezcompiler' },
-    ],
-  },
   { t: 'tokalabs', c: 'tokalabs', u: 'https://tokalabs.dev', d: 'Greatness, Together' },
   { t: 'Relocate', c: 'tools', u: 'https://tommfr38.github.io/relocate/', d: "Change your phone's GPS location with ease." },
   {

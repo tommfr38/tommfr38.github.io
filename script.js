@@ -1,7 +1,7 @@
 // c = category. Entries with `links` have several destinations instead of one `u`.
 // slot = pinned 0-based position in the list; enforced below, so adding or reordering entries never moves it.
 const projects = [
-  { t: 'NeverFap', c: 'tools', u: 'https://tommfr38.github.io/neverfap/', d: 'Stop gooning. Live healthier.' },
+  { t: 'NeverFap', c: 'tools', u: 'https://neverfap.tommfr38.com', d: 'Stop gooning. Live healthier.' },
   {
     t: 'Claude Viewer',
     c: 'tools',
@@ -12,9 +12,18 @@ const projects = [
     ],
   },
   { t: 'TEdit-linux', c: 'tools', u: 'https://github.com/tommfr38/TEdit-linux', d: 'Native Rust rewrite of the TEdit Terraria world editor for Linux.' },
+  { t: 'Vinny', c: 'tools', u: 'https://github.com/tommfr38/vinny', d: 'The coolest mod for Discord Phoenix!'},
+    {
+    t: 'ezc',
+    c: 'tools',
+    d: 'Compile any folder of code into a Mac .app. Python, C, C++, Swift, Rust, C#, Go, Java and more.',
+    links: [
+      { t: 'install', u: 'https://tommfr38.com/ezcompiler/' },
+      { t: 'source', u: 'https://github.com/tommfr38/ezcompiler' },
+    ],
+  },
   { t: 'tokalabs', c: 'tokalabs', u: 'https://tokalabs.dev', d: 'Greatness, Together' },
   { t: 'Relocate', c: 'tools', u: 'https://tommfr38.github.io/relocate/', d: "Change your phone's GPS location with ease." },
-  {t: 'toexe', c: 'tools', slot: 6, u: 'https://tommfr38.com/toexe/', d: 'Turn a Mac .app into a Windows .exe (Electron and Java apps), from the terminal.' },
   {
     t: 'ezc',
     c: 'tools',
@@ -36,7 +45,7 @@ const projects = [
   },
   { t: 'Games Library', c: 'games', u: 'https://tommfr38.com/gameslibrary/', d: 'A library of minigames: Wordle, Tetris, Snake, 2048 and more.' },
   {
-    t: 'MC Mods',
+    t: 'Minecraft Mods',
     c: 'mods',
     d: 'My Minecraft mods. Twilight Forest Boss: all rights to @D_ANGRY_MODDER.',
     links: [
@@ -84,6 +93,7 @@ const projects = [
   { t: 'BotSend', c: 'discord', u: 'https://tommfr38.github.io/botsend/', d: 'Send text messages with a Discord bot easily.' },
   { t: 'PassNote', c: 'tools', u: 'https://tommfr38.github.io/passnote/', d: 'Hide information unsecurely.' },
   { t: 'Magic 8 Ball', c: 'fun', u: 'https://tommfr38.github.io/magic8ball/', d: 'Browser-based magic 8 ball that gives random answers to questions.' },
+  {t: 'toexe', c: 'tools', slot: 6, u: 'https://tommfr38.com/toexe/', d: 'Turn a Mac .app into a Windows .exe (Electron and Java apps), from the terminal.' },
   { t: 'GTA VI Countdown', c: 'info', u: 'https://tommfr38.github.io/gta6/', d: 'Countdown to GTA VI (if it even releases).' },
 ];
 
